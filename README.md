@@ -37,7 +37,7 @@ This project is designed to be run from the command line using the `main.py` scr
 2.  **Python Environment**: It is recommended to use a virtual environment.
 3.  **Dependencies**: Install the required Python packages:
     ```bash
-    uv pip install -r requirements.txt 
+    uv sync 
     ```
     *(Note: You will need to create a `requirements.txt` file from `pyproject.toml` if you don't have one)*
 
